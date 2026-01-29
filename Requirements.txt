@@ -1,0 +1,11 @@
+
+---
+
+## 📦 requirements.txt
+
+```txt
+streamlit
+nltk
+spacy
+pdfplumber
+python-docx
